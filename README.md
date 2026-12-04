@@ -1,2 +1,49 @@
-# qa-portfolio
-Junior QA portfolyom: Postman API testleri
+# QA Portfolyo: Reqres API Testleri (Postman)
+
+Postman ile hazırladığım API test koleksiyonu. Amacım API testinin temel mantığını (durum kodu, yanıt süresi, yanıt gövdesi doğrulaması, negatif testler) uygulamalı göstermek.
+
+## Test edilen API
+
+[ReqRes](https://reqres.in): test ve prototip amaçlı ücretsiz bir örnek (mock) API. Gerçek veri kaydetmez, bu yüzden POST/PUT/DELETE istekleri sadece örnek cevap döner.
+
+## Kapsam
+
+Koleksiyonda 11 istek ve 27 otomatik test var:
+
+| # | İstek | Ne doğrulanıyor |
+|---|---|---|
+| 01 | GET kullanıcı listesi | 200, yanıt süresi, sayfa ve kullanıcı sayısı, id/email alanları |
+| 02 | GET tek kullanıcı | 200, doğru id, email dolu |
+| 03 | GET olmayan kullanıcı | 404 ve boş gövde (negatif test) |
+| 04 | POST kullanıcı oluştur | 201, gönderilen verinin geri dönmesi, id ve createdAt |
+| 05 | PUT kullanıcı güncelle | 200, güncel değer, updatedAt |
+| 06 | DELETE kullanıcı sil | 204 ve boş gövde |
+| 07 | POST kayıt (başarılı) | 200 ve token |
+| 08 | POST kayıt (şifresiz) | 400 ve hata mesajı (negatif test) |
+| 09 | POST giriş (başarılı) | 200 ve token |
+| 10 | POST giriş (şifresiz) | 400 ve hata mesajı (negatif test) |
+| 11 | GET gecikmeli yanıt | delay=3 ile yanıt süresinin 2,5 saniyeyi aşması |
+
+## Nasıl çalıştırılır
+
+1. `.json` dosyasını indir ve Postman'de **Import** et.
+2. Koleksiyonun **Variables** sekmesine şu iki değişkeni ekle:
+   - `baseUrl`: `https://reqres.in/api`
+   - `apiKey`: reqres.in adresinden aldığın ücretsiz API anahtarı
+3. Koleksiyonu **Run** ile çalıştır.
+
+API anahtarım güvenlik nedeniyle dosyaya dahil edilmedi. Ücretsiz paketin günlük istek sınırı olduğu için koleksiyonu gün içinde çok kez çalıştırmamak gerekir.
+
+## Sonuç
+
+Son çalıştırmada 27 testin 27'si geçti, 0 hata.
+
+## Kullanılan araçlar
+
+Postman (Collection Runner, JavaScript ile assertion testleri), GitHub
+
+## Öğrendiklerim
+
+- Sunucunun ürettiği değerleri (id, tarih) testte sabit yazmak yerine alanın varlığını kontrol etmek
+- Negatif testlerde hem durum kodunu hem hata mesajını doğrulamak
+- Başarısız bir testte önce kendi isteğimi kontrol etmek: gecikme testim, adreste `?delay=3` parametresini unuttuğum için başarısız olmuştu
