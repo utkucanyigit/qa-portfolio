@@ -37,6 +37,9 @@ API anahtarım güvenlik nedeniyle dosyaya dahil edilmedi. Ücretsiz paketin gü
 ## Sonuç
 
 Son çalıştırmada 27 testin 27'si geçti, 0 hata.
+![Runner sonucu 1](runner-sonuc-1.png)
+
+![Runner sonucu 2](runner-sonuc-2.png)
 
 ## Kullanılan araçlar
 
