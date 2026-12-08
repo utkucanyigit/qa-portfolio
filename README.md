@@ -50,3 +50,9 @@ Postman (Collection Runner, JavaScript ile assertion testleri), GitHub
 - Sunucunun ürettiği değerleri (id, tarih) testte sabit yazmak yerine alanın varlığını kontrol etmek
 - Negatif testlerde hem durum kodunu hem hata mesajını doğrulamak
 - Başarısız bir testte önce kendi isteğimi kontrol etmek: gecikme testim, adreste `?delay=3` parametresini unuttuğum için başarısız olmuştu
+
+## Arayüz Testi ve Hata Raporları (Sauce Demo)
+
+saucedemo.com üzerinde `standard_user` ile doğru akışı inceleyip `problem_user` ile aynı akışı tekrarladım ve farkları hata raporu olarak yazdım. 4 hata raporlandı: yanlış ürün sayfasının açılması, ürün görsellerinin hatalı olması, checkout formunda Last Name alanının First Name'i silmesi ve bazı ürünlerde Remove düğmesinin çalışmaması. Her raporda adımlar, beklenen sonuç, gerçekleşen sonuç ve ekran görüntüleri var.
+
+[Hata raporları (PDF)](Hata-Raporlari-Sauce-Demo.pdf)
