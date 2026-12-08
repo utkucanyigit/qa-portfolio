@@ -1,3 +1,19 @@
+#  This is my Junior QA portfolio.
+
+**Postman API Tests (ReqRes):**
+- 11 requests covering GET, POST, PUT, DELETE
+- 27 automated assertions (status codes, response time, body validation, negative cases)
+- Includes successful and failed register/login scenarios
+- Collection Runner results: 27/27 passed
+
+**Bug Reports (Sauce Demo):**
+- Manual testing on saucedemo.com
+- 4 detailed bug reports with steps, expected vs actual results, and screenshots
+- Issues found with problem_user (wrong product page, broken images, form issues, non-working Remove button)
+
+How to run the Postman collection is explained below in Turkish.
+
+
 # QA Portfolyo: Reqres API Testleri (Postman)
 
 Postman ile hazırladığım API test koleksiyonu. Amacım API testinin temel mantığını (durum kodu, yanıt süresi, yanıt gövdesi doğrulaması, negatif testler) uygulamalı göstermek.
