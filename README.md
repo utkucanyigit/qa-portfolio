@@ -72,3 +72,10 @@ Postman (Collection Runner, JavaScript ile assertion testleri), GitHub
 saucedemo.com üzerinde `standard_user` ile doğru akışı inceleyip `problem_user` ile aynı akışı tekrarladım ve farkları hata raporu olarak yazdım. 4 hata raporlandı: yanlış ürün sayfasının açılması, ürün görsellerinin hatalı olması, checkout formunda Last Name alanının First Name'i silmesi ve bazı ürünlerde Remove düğmesinin çalışmaması. Her raporda adımlar, beklenen sonuç, gerçekleşen sonuç ve ekran görüntüleri var.
 
 [Hata raporları (PDF)](Hata-Raporlari-Sauce-Demo.pdf)
+
+
+## Test Senaryoları (Manuel Test)
+
+Sauce Demo giriş (login) ekranı için 8 test senaryosu yazdım ve çalıştırdım: geçerli ve geçersiz giriş, boş alanlar, kilitli kullanıcı, yavaş kullanıcı (performance_glitch_user), çıkış ve giriş yapmadan sayfaya erişme. Her senaryoda adımlar, beklenen sonuç, gerçekleşen sonuç ve durum var.
+
+[Test senaryoları (Excel)](Test-Senaryolari-Sauce-Demo-Login.xlsx)
